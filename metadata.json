@@ -1,0 +1,6 @@
+{
+  "name": "Infinity Speak",
+  "description": "Learn Languages the Smart Way. Master 30+ languages with structured lessons, gamification, flashcards, pronunciation practice, and AI tutoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
